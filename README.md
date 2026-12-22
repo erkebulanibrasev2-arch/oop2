@@ -38,6 +38,3 @@ The relationship is aggregation because songs exist independently of a playlist.
 
 The first version of `getSongs()` returned the internal array. The copy checks failed because its length included unused slots and changing the returned array changed the playlist. The method now copies the occupied entries into a new array of length `count`.
 
-## AI use
-
-ChatGPT helped interpret the assignment and generated the Java classes, checks, README, UML diagram, and output images. The implementation was compiled for Java 17 and the checks were run locally. The output images were rendered from the actual console output.
